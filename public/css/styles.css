@@ -1,0 +1,239 @@
+:root {
+  --brand-blue: #1d4ed8;
+  --brand-blue-soft: #eff6ff;
+  --brand-teal: #0d9488;
+  --bg-app: #f4f7fb;
+  --surface: #ffffff;
+  --border-color: #e2e8f0;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --status-normal-fg: #059669;
+  --status-normal-bg: #ecfdf5;
+  --status-low-fg: #d97706;
+  --status-low-bg: #fffbeb;
+  --status-high-fg: #dc2626;
+  --status-high-bg: #fef2f2;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  background-color: var(--surface);
+  border-inline-end: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1d4ed8, #0d9488);
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.sidebar .nav-link,
+#mobileNav .nav-link {
+  color: var(--text-muted);
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar .nav-link:hover,
+#mobileNav .nav-link:hover {
+  background-color: #f1f5f9;
+  color: var(--text-main);
+}
+
+.sidebar .nav-link.active,
+#mobileNav .nav-link.active {
+  background-color: var(--brand-blue-soft);
+  color: var(--brand-blue);
+  font-weight: 600;
+}
+
+.topbar {
+  min-height: 60px;
+  border-color: var(--border-color) !important;
+  z-index: 1020;
+}
+
+.disclaimer-bar {
+  background-color: #f0f9ff;
+  border-color: #bae6fd !important;
+  color: #0c4a6e;
+}
+
+.card {
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.kpi-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+.kpi-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.status-Normal {
+  color: var(--status-normal-fg);
+  background-color: var(--status-normal-bg);
+}
+
+.status-Low {
+  color: var(--status-low-fg);
+  background-color: var(--status-low-bg);
+}
+
+.status-High {
+  color: var(--status-high-fg);
+  background-color: var(--status-high-bg);
+}
+
+.table > thead th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  font-weight: 600;
+  background-color: #f8fafc;
+}
+
+.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+
+.sortable:hover {
+  color: var(--brand-blue);
+}
+
+.chart-box {
+  position: relative;
+  height: 280px;
+  width: 100%;
+}
+
+.chart-box-lg {
+  position: relative;
+  height: 340px;
+  width: 100%;
+}
+
+/* Patient 3-Stage Stepper */
+.track-stepper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.track-step {
+  position: relative;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background-color: #f8fafc;
+}
+
+.track-step-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  background-color: #e2e8f0;
+  color: #64748b;
+}
+
+.track-step-completed {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.track-step-completed .track-step-circle {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+.track-step-active {
+  background-color: #eff6ff;
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+}
+
+.track-step-active .track-step-circle {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+@media (max-width: 767.98px) {
+  .track-stepper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+  }
+  .no-print,
+  .sidebar,
+  .topbar,
+  .btn,
+  .modal {
+    display: none !important;
+  }
+  .main-content {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+  .card {
+    box-shadow: none !important;
+    border-color: #cbd5e1 !important;
+    break-inside: avoid;
+  }
+}

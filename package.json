@@ -1,0 +1,19 @@
+{
+  "name": "medical-analysis-tracker",
+  "version": "1.0.0",
+  "description": "Prototype web application for tracking and visualizing medical laboratory test results.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node db/seed.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "chart.js": "^4.4.7",
+    "express": "^4.21.2",
+    "multer": "^2.5.0",
+    "sweetalert2": "^11.27.0"
+  }
+}

@@ -1,0 +1,38 @@
+# Status (ticket moves update this automatically; other states: teamctl.py status <ID> <state> --task "...")
+Updated: 2026-12-29 23:46
+
+- PM | idle |
+- MKT | idle |
+- ARCH | idle |
+- UX | idle |
+- BE | idle |
+- FE | idle |
+- MOB | idle |
+- OPS | idle |
+- SEC | idle |
+- QA | idle |
+- CEO | idle |
+- CTO | idle |
+- COO | idle |
+- CS | idle |
+- SLS | idle |
+- CSU | idle |
+- GRW | idle |
+- DA | idle |
+- BIE | idle |
+- DS | idle |
+- DBA | idle |
+- MLE | idle |
+- DE | idle |
+- FIN | idle |
+- LGL | idle |
+- HR | idle |
+- RND | idle |
+- SUP | idle |
+- INF | idle |
+- SYS | idle |
+- NET | idle |
+- ISEC | idle |
+- ENV | idle |
+- VID | idle |
+- ADS | idle |
